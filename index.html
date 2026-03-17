@@ -1,1 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Dev Blog</title>
+    <style>
+        /* 기본 설정 */
+        body {
+            margin: 0;
+            font-family: 'Consolas', 'Noto Sans KR', monospace;
+            background-color: #0d1117;
+            color: #c9d1d9;
+        }
 
+        a {
+            text-decoration: none;
+            color: #58a6ff;
+        }
+
+        /* 레이아웃 */
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+
+        /* 사이드바 */
+        .sidebar {
+            width: 260px;
+            background-color: #161b22;
+            padding: 20px;
+            box-sizing: border-box;
+            border-right: 1px solid #30363d;
+        }
+
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 2px solid #30363d;
+        }
+
+        .profile h2 {
+            margin: 15px 0 5px;
+            font-size: 20px;
+        }
+
+        .profile p {
+            font-size: 13px;
+            color: #8b949e;
+        }
+
+        .menu {
+            margin-top: 30px;
+        }
+
+        .menu a {
+            display: block;
+            padding: 10px 0;
+            border-bottom: 1px solid #30363d;
+            font-size: 14px;
+        }
+
+        /* 메인 콘텐츠 */
+        .main {
+            flex: 1;
+            padding: 30px;
+            overflow-y: auto;
+        }
+
+        .header {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 10px;
+        }
+
+        /* 게시글 카드 */
+        .post {
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            background-color: #161b22;
+            transition: 0.2s;
+        }
+
+        .post:hover {
+            border-color: #58a6ff;
+        }
+
+        .post-title {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .post-meta {
+            font-size: 12px;
+            color: #8b949e;
+            margin: 5px 0 10px;
+        }
+
+        .post-summary {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- 사이드바 -->
+    <aside class="sidebar">
+        <div class="profile">
+            <img src="https://via.placeholder.com/100" alt="profile">
+            <h2>Backend Dev</h2>
+            <p>Java · Spring · 10년차 개발자</p>
+            <p>문제 해결과 구조 설계를 좋아합니다.</p>
+        </div>
+
+        <div class="menu">
+            <a href="#">📌 Home</a>
+            <a href="#">📂 Posts</a>
+            <a href="#">📁 Projects</a>
+            <a href="#">📧 Contact</a>
+        </div>
+    </aside>
+
+    <!-- 메인 영역 -->
+    <main class="main">
+        <div class="header">📖 Latest Posts</div>
+
+        <div class="post">
+            <div class="post-title">
+                <a href="#">Spring 트랜잭션 동작 원리 완전 정리</a>
+            </div>
+            <div class="post-meta">2026-03-17 · Backend · Spring</div>
+            <div class="post-summary">
+                Spring의 @Transactional이 내부적으로 어떻게 동작하는지,
+                프록시 기반 AOP와 함께 깊이 있게 분석합니다.
+            </div>
+        </div>
+
+        <div class="post">
+            <div class="post-title">
+                <a href="#">JPA 성능 최적화 전략</a>
+            </div>
+            <div class="post-meta">2026-03-15 · Database · JPA</div>
+            <div class="post-summary">
+                N+1 문제 해결부터 fetch 전략, batch 처리까지
+                실무에서 바로 적용 가능한 최적화 방법을 정리했습니다.
+            </div>
+        </div>
+
+        <div class="post">
+            <div class="post-title">
+                <a href="#">동시성 문제와 해결 전략</a>
+            </div>
+            <div class="post-meta">2026-03-10 · System · Concurrency</div>
+            <div class="post-summary">
+                멀티스레드 환경에서 발생하는 문제들과
+                synchronized, lock, CAS 방식의 차이를 설명합니다.
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
